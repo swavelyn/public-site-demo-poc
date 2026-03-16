@@ -1,0 +1,145 @@
+import type { DemoCase } from '../types';
+
+export const demoCases: DemoCase[] = [
+  {
+    id: 'FRM-2048',
+    patientAlias: 'Patient Atlas',
+    therapy: 'Specialty immunology starter',
+    priority: 'High',
+    status: 'Needs review',
+    reason: 'Prior authorization stalled after payer requested additional chart notes.',
+    payer: 'Blue Horizon Commercial',
+    prescriber: 'Dr. Elena Ortiz',
+    owner: 'Sarah Johnson',
+    dueLabel: 'Today, 3:00 PM',
+    nextStep: 'Package missing chart notes and send payer-ready update to the office.',
+    summary:
+      'A high-value new start is at risk of missing first fill timing. The FRM needs to review the blocker, coordinate with the office, and keep the payer timeline moving.',
+    blockers: [
+      'Chart note attachment missing from the previous submission',
+      'Office contact requested a payer-ready checklist before resubmitting',
+      'Patient start date target is this week',
+    ],
+    highlights: ['New start', 'Commercial coverage', 'Office waiting on guidance'],
+    timeline: [
+      {
+        id: 'atlas-1',
+        title: 'PA request opened',
+        detail: 'Hub intake flagged the case for commercial benefits review.',
+        timeLabel: 'Mon 8:45 AM',
+      },
+      {
+        id: 'atlas-2',
+        title: 'Payer follow-up received',
+        detail: 'Additional chart notes requested before review can continue.',
+        timeLabel: 'Tue 11:10 AM',
+      },
+      {
+        id: 'atlas-3',
+        title: 'Office outreach queued',
+        detail: 'FRM prepared office-facing summary and next-step recommendations.',
+        timeLabel: 'Today 9:25 AM',
+      },
+    ],
+  },
+  {
+    id: 'FRM-2056',
+    patientAlias: 'Patient Beacon',
+    therapy: 'Rare disease continuation',
+    priority: 'Medium',
+    status: 'In progress',
+    reason: 'Copay support pathway is active, but specialty pharmacy still needs benefit confirmation.',
+    payer: 'Northstar Medicare',
+    prescriber: 'Dr. Marcus Chen',
+    owner: 'Sarah Johnson',
+    dueLabel: 'Tomorrow, 10:30 AM',
+    nextStep: 'Confirm benefit outcome with specialty pharmacy and align refill timing.',
+    summary:
+      'The access path is open, but the team still needs a clean handoff between support enrollment and pharmacy processing.',
+    blockers: [
+      'Specialty pharmacy has not acknowledged the latest benefits update',
+      'Patient refill window starts in 48 hours',
+    ],
+    highlights: ['Refill risk', 'Support active', 'Pharmacy follow-up'],
+    timeline: [
+      {
+        id: 'beacon-1',
+        title: 'Benefits verification complete',
+        detail: 'Coverage status confirmed and patient support eligibility noted.',
+        timeLabel: 'Yesterday 2:15 PM',
+      },
+      {
+        id: 'beacon-2',
+        title: 'Pharmacy pinged',
+        detail: 'FRM requested confirmation of next ship date and outstanding blockers.',
+        timeLabel: 'Today 8:05 AM',
+      },
+    ],
+  },
+  {
+    id: 'FRM-2062',
+    patientAlias: 'Patient Harbor',
+    therapy: 'Oncology bridge supply',
+    priority: 'High',
+    status: 'Escalated',
+    reason: 'Coverage gap created a risk of therapy interruption before bridge support starts.',
+    payer: 'Coastal Exchange',
+    prescriber: 'Dr. Nina Patel',
+    owner: 'Sarah Johnson',
+    dueLabel: 'Today, 5:00 PM',
+    nextStep: 'Coordinate bridge request package and notify care team of temporary fill path.',
+    summary:
+      'This case is already escalated because interruption risk is immediate. The value of the FRM workflow is in compressing the time between risk identification and a usable access plan.',
+    blockers: [
+      'Coverage lapse effective this week',
+      'Bridge form requires a prescriber signature',
+      'Care team needs a single source of truth for the fill plan',
+    ],
+    highlights: ['Therapy at risk', 'Bridge support', 'Care-team coordination'],
+    timeline: [
+      {
+        id: 'harbor-1',
+        title: 'Interruption risk detected',
+        detail: 'Dashboard logic flagged a gap between coverage end date and refill timing.',
+        timeLabel: 'Yesterday 4:40 PM',
+      },
+      {
+        id: 'harbor-2',
+        title: 'Escalation triggered',
+        detail: 'Case promoted for same-day review with bridge support workflow.',
+        timeLabel: 'Today 7:50 AM',
+      },
+    ],
+  },
+  {
+    id: 'FRM-2074',
+    patientAlias: 'Patient Summit',
+    therapy: 'Neurology conversion',
+    priority: 'Low',
+    status: 'Ready for handoff',
+    reason: 'Office has all payer guidance and the case is ready for a clean specialty pharmacy handoff.',
+    payer: 'Apex Commercial',
+    prescriber: 'Dr. Rachel Kim',
+    owner: 'Sarah Johnson',
+    dueLabel: 'This week',
+    nextStep: 'Send completion note and transfer ownership to the dispense team.',
+    summary:
+      'This is the handoff state MKT can show as the outcome of the FRM workflow: clear payer guidance, aligned stakeholders, and next steps ready for execution.',
+    blockers: ['Awaiting final office acknowledgment'],
+    highlights: ['Handoff ready', 'Payer guidance complete', 'Low-touch follow-up'],
+    timeline: [
+      {
+        id: 'summit-1',
+        title: 'Office education completed',
+        detail: 'Team reviewed coverage criteria and preferred submission package.',
+        timeLabel: 'Mon 1:30 PM',
+      },
+      {
+        id: 'summit-2',
+        title: 'Handoff summary drafted',
+        detail: 'Case packaged for downstream pharmacy coordination.',
+        timeLabel: 'Today 10:15 AM',
+      },
+    ],
+  },
+];
